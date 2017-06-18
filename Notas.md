@@ -9,3 +9,5 @@ Escenario 3: son una serie de actividades que requieren la contratación de vari
 Tareas:
 
 Aun tiene un fallo de segmento en la impresión de la OC, arreglar.
+
+Que pasa si no hay instalaciones pendientes? donde e verifican las instalaciones pendientes?
